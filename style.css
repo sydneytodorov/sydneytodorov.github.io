@@ -139,7 +139,6 @@ footer {
     }
 }
 
-/* Quote boxes on the home page */
 .quote-boxes { margin-top: 42px; text-align: left; }
 .quote-boxes .quote-card {
     margin: 22px 0;
@@ -152,7 +151,7 @@ footer {
 }
 .quote-boxes .quote-card p { margin: 0 0 12px; font-size: 20px; font-style: italic; line-height: 1.6; }
 .quote-boxes cite { display: block; font-size: 16px; font-style: normal; color: #555; }
-/* Resume and research layouts */
+
 .resume-content, .research-content { width: 86%; max-width: 1100px; font-family: Georgia, serif; }
 .resume-content h2, .research-content h2 { color: #222; margin: 0 0 28px; font-size: 32px; }
 .resume-content .button { margin: 0 0 20px; font-family: Arial, sans-serif; background: #a457a2; }
@@ -164,7 +163,7 @@ footer {
 .research-content {
     font-family: 'Courier New', Courier, monospace;
 }
-.research-content p {
+.resume-content {
     font-size: 17px;
 }
 .resume-content {
