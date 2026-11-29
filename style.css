@@ -163,6 +163,10 @@ footer {
 .research-content {
     font-family: 'Courier New', Courier, monospace;
 }
+.research-content h2 {
+    font-size: 30px;
+    color: rgb(197, 121, 195);
+}
 .resume-content {
     font-family: 'Courier New', Courier, monospace;
 }
